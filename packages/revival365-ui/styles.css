@@ -1,0 +1,94 @@
+:root {
+  --background: #f4f7fb;
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-strong: #ffffff;
+  --border: rgba(15, 23, 42, 0.08);
+  --text: #0f1c37;
+  --muted: #5f6f8d;
+  --navy: #102142;
+  --blue: #2c7ef8;
+  --blue-soft: #dfeeff;
+  --emerald: #0f9f76;
+  --emerald-soft: #d9f6ee;
+  --amber: #f4a93a;
+  --shadow: 0 30px 80px rgba(17, 28, 68, 0.12);
+  --radius-xl: 32px;
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --font-sans: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+}
+
+.btn {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.75rem 1.4rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: auto;
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-primary {
+  background: var(--navy);
+  border: 1px solid var(--navy);
+  color: #ffffff !important;
+  box-shadow: 0 12px 28px rgba(16, 33, 66, 0.14);
+}
+
+.btn-primary:hover {
+  background: #17315f;
+  border-color: #17315f;
+  color: #ffffff !important;
+}
+
+.btn-secondary {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  color: var(--navy) !important;
+}
+
+.btn-secondary:hover {
+  border-color: rgba(44, 126, 248, 0.28);
+  color: var(--blue) !important;
+}
+
+.btn-light {
+  background: #ffffff;
+  border: 1px solid #ffffff;
+  color: var(--navy) !important;
+}
+
+.btn-light:hover {
+  color: var(--blue) !important;
+}
+
+.btn-on-dark {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #ffffff !important;
+}
+
+.btn-on-dark:hover {
+  border-color: rgba(255, 255, 255, 0.55);
+  color: #ffffff !important;
+}
